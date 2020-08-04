@@ -1247,9 +1247,9 @@
 |
 |2
 |image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-2.png[]
-|mvou
+|mbou
 |
-|mvou
+|mbou
 |
 |
 |
@@ -1324,9 +1324,9 @@
 |
 |@
 |image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-at-sign.png[]
-|mvouU
+|mbouU
 |
-|mvouU
+|mbouU
 |
 |
 |
@@ -1962,9 +1962,9 @@
 |
 |@
 |image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-at-sign.png[]
-|indvouUR
+|indbouUR
 |
-|indvouUR
+|indbouUR
 |
 |
 |
@@ -2105,9 +2105,9 @@
 |
 |2
 |image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-2.png[]
-|indvouUL
+|indbouUL
 |
-|indvouUL
+|indbouUL
 |
 |
 |
@@ -2380,9 +2380,9 @@
 |
 |W
 |image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-W.png[]
-|fdvouDR
-|spec_apos-fdvouD
-|fdvouDR
+|fdbouDR
+|spec_apos-fdbouD
+|fdbouDR
 |if after apos
 |
 |
@@ -2589,9 +2589,9 @@
 |
 |w
 |image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-w.png[]
-|fdvouU
+|fdbouU
 |
-|fdvouU
+|fdbouU
 |
 |
 |
@@ -2798,9 +2798,9 @@
 |
 |∑
 |image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-sigma.png[]
-|fdvouUR
+|fdbouUR
 |
-|fdvouUR
+|fdbouUR
 |
 |
 |Goes above martyria.
