@@ -12,7 +12,7 @@ A stroke. Many glyphs can make up a single neume. Ex: hypsele
 ### Neume
 "A melodic gesture or a coherent unit of vocal expression" (taken from the [Neumes Project](http://www.scribeserver.com/NEUMES/help/primer_western/transcription.htm)). Ex: oligon
 
-### Neume Chunk
+### Neume Chunk/Group
 A combination of neumes (base neume, stacked neumes, accidentals, etc). Ex: olig_ken2U_psefD_gorgU2
 
 ### Neumed Syllable
