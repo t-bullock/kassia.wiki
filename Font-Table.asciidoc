@@ -1,3 +1,7 @@
+ifdef::env-github[]
+:imagesdir: https://github.com/t-bullock/kassia/blob/master/docs/org
+endif::[]
+
 [cols=9*,options=header]
 
 |===
@@ -14,7 +18,7 @@
 
 |Main
 |A
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-A.png[]
+|image:ka_fontimages/main-capital-A.png[]
 |klasD
 |
 |klasD
@@ -25,7 +29,7 @@
 
 |
 |a
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-a.png[]
+|image:ka_fontimages/main-a.png[]
 |klasU
 |
 |klasU
@@ -36,7 +40,7 @@
 
 |
 |D
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-D.png[]
+|image:ka_fontimages/main-capital-D.png[]
 |haplD
 |
 |haplD
@@ -47,7 +51,7 @@
 
 |
 |d
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-d.png[]
+|image:ka_fontimages/main-d.png[]
 |klasL
 |spec_ison-klasU
 |klasU
@@ -58,7 +62,7 @@
 
 |
 |F
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-F.png[]
+|image:ka_fontimages/main-capital-F.png[]
 |diplDR
 |spec_apos-diplD
 |diplD
@@ -69,7 +73,7 @@
 
 |
 |f
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-f.png[]
+|image:ka_fontimages/main-f.png[]
 |diplD
 |
 |diplD
@@ -80,7 +84,7 @@
 
 |
 |G
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-G.png[]
+|image:ka_fontimages/main-capital-G.png[]
 |tripDR
 |spec_apos-tripD
 |tripD
@@ -91,7 +95,7 @@
 
 |
 |g
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-g.png[]
+|image:ka_fontimages/main-g.png[]
 |tripD
 |
 |tripD
@@ -102,7 +106,7 @@
 
 |
 |H
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-H.png[]
+|image:ka_fontimages/main-capital-H.png[]
 |tetrDR
 |spec_apos-tetrD
 |tetrD
@@ -113,7 +117,7 @@
 
 |
 |h
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-h.png[]
+|image:ka_fontimages/main-h.png[]
 |tetrD
 |
 |tetrD
@@ -124,7 +128,7 @@
 
 |
 |J
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-J.png[]
+|image:ka_fontimages/main-capital-J.png[]
 |antiD2
 |
 |antiD2
@@ -135,7 +139,7 @@
 
 |
 |j
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-j.png[]
+|image:ka_fontimages/main-j.png[]
 |antiD
 |
 |antiD
@@ -146,7 +150,7 @@
 
 |
 |K
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-K.png[]
+|image:ka_fontimages/main-capital-K.png[]
 |antiD2-haplD2
 |liga_antiD2-haplD2
 |antiD2-haplD2
@@ -157,7 +161,7 @@
 
 |
 |k
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-k.png[]
+|image:ka_fontimages/main-k.png[]
 |antiD-haplD
 |liga_antiD-haplD
 |antiD-haplD
@@ -168,7 +172,7 @@
 
 |
 |l
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-l.png[]
+|image:ka_fontimages/main-l.png[]
 |akaplDR
 |spec_apos-antiD-haplD
 |antiD-haplD
@@ -179,7 +183,7 @@
 
 |
 |M
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-M.png[]
+|image:ka_fontimages/main-capital-M.png[]
 |klasD-psefD2
 |spec_peta-klasD-psefD2
 |klasD-psefD2
@@ -190,7 +194,7 @@
 
 |
 |m
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-m.png[]
+|image:ka_fontimages/main-m.png[]
 |klasD-psefD2
 |liga_klasD-psefD2
 |klasD-psefD2
@@ -201,7 +205,7 @@
 
 |
 |N
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-N.png[]
+|image:ka_fontimages/main-capital-N.png[]
 |psefD2
 |
 |psefD2
@@ -212,7 +216,7 @@
 
 |
 |n
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-n.png[]
+|image:ka_fontimages/main-n.png[]
 |psefD
 |
 |psefD
@@ -223,7 +227,7 @@
 
 |
 |S
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-S.png[]
+|image:ka_fontimages/main-capital-S.png[]
 |klasDR
 |spec_peta-klasD
 |klasDR
@@ -234,7 +238,7 @@
 
 |
 |s
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-s.png[]
+|image:ka_fontimages/main-s.png[]
 |klasUR
 |spec_apos-klasU
 |klasUR
@@ -245,7 +249,7 @@
 
 |
 |[
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-left-bracket.png[]
+|image:ka_fontimages/main-left-bracket.png[]
 |heteD
 |
 |heteD
@@ -256,7 +260,7 @@
 
 |
 |]
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-right-bracket.png[]
+|image:ka_fontimages/main-right-bracket.png[]
 |endoD
 |
 |endoD
@@ -267,7 +271,7 @@
 
 |
 |{
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-left-curly-bracket.png[]
+|image:ka_fontimages/main-left-curly-bracket.png[]
 |heteD2
 |
 |heteD2
@@ -278,7 +282,7 @@
 
 |
 |\|
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-pipe.png[]
+|image:ka_fontimages/main-pipe.png[]
 |barlU
 |
 |barlU
@@ -289,7 +293,7 @@
 
 |
 |}
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-right-curly-bracket.png[]
+|image:ka_fontimages/main-right-curly-bracket.png[]
 |barlUL
 |
 |barlU
@@ -300,7 +304,7 @@
 
 |
 |~
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-tilde.png[]
+|image:ka_fontimages/main-tilde.png[]
 |kent
 |
 |kent
@@ -311,7 +315,7 @@
 
 |
 |«
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-left-double-caret.png[]
+|image:ka_fontimages/main-left-double-caret.png[]
 |barlUR
 |
 |barlUR
@@ -322,7 +326,7 @@
 
 |
 |å
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-a-ring.png[]
+|image:ka_fontimages/main-a-ring.png[]
 |klasU1.1L0.9
 |spec_elaf-klasU
 |klasU
@@ -333,7 +337,7 @@
 
 |
 |ƒ
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-florin.png[]
+|image:ka_fontimages/main-florin.png[]
 |diplDR1.5
 |spec_elaf-diplD
 |diplD
@@ -344,7 +348,7 @@
 
 |
 |˚
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-alternate-degree-sign.png[]
+|image:ka_fontimages/main-alternate-degree-sign.png[]
 |akaplD1.5
 |spec_peta-antiD
 |antiD
@@ -355,7 +359,7 @@
 
 |
 |‘
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-left-single-quote.png[]
+|image:ka_fontimages/main-left-single-quote.png[]
 |spsef
 |spec_heteD-psefD
 |psef
@@ -366,7 +370,7 @@
 
 |
 |“
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-left-double-quote.png[]
+|image:ka_fontimages/main-left-double-quote.png[]
 |heteDR2
 |spec_apos-heteD
 |heteDR2
@@ -377,7 +381,7 @@
 
 |
 |”
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-right-double-quote.png[]
+|image:ka_fontimages/main-right-double-quote.png[]
 |heteD2
 |
 |heteD2
@@ -388,7 +392,7 @@
 
 |
 |∂
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-derivative.png[]
+|image:ka_fontimages/main-derivative.png[]
 |haplDR
 |spec_hypo-haplD
 |haplDR
@@ -399,7 +403,7 @@
 
 |
 |'
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-single-quote.png[]
+|image:ka_fontimages/main-single-quote.png[]
 |homaD
 |
 |homaD
@@ -410,7 +414,7 @@
 
 |
 |"
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-double-quote.png[]
+|image:ka_fontimages/main-double-quote.png[]
 |homaD2
 |
 |homaD2
@@ -421,7 +425,7 @@
 
 |
 |:
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-colon.png[]
+|image:ka_fontimages/main-colon.png[]
 |homaD2R
 |
 |homaD2R
@@ -432,7 +436,7 @@
 
 |
 |;
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-semicolon.png[]
+|image:ka_fontimages/main-semicolon.png[]
 |homaDR
 |
 |homaDR
@@ -443,7 +447,7 @@
 
 |
 |B
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-B.png[]
+|image:ka_fontimages/main-capital-B.png[]
 |lpsef
 |
 |lpsef
@@ -454,7 +458,7 @@
 
 |
 |C
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-C.png[]
+|image:ka_fontimages/main-capital-C.png[]
 |olig-apelUL-ken2UR
 |
 |olig-apelUL-ken2UR
@@ -465,7 +469,7 @@
 
 |
 |E
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-E.png[]
+|image:ka_fontimages/main-capital-E.png[]
 |peta-apelU
 |
 |peta-apelU
@@ -476,7 +480,7 @@
 
 |
 |I
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-I.png[]
+|image:ka_fontimages/main-capital-I.png[]
 |peta-chamU-chamU2
 |
 |peta-chamU-chamU2
@@ -487,7 +491,7 @@
 
 |
 |L
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-L.png[]
+|image:ka_fontimages/main-capital-L.png[]
 |apo2
 |
 |apo2
@@ -498,7 +502,7 @@
 
 |
 |O
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-O.png[]
+|image:ka_fontimages/main-capital-O.png[]
 |peta-aposU-chamU2-chamU3
 |
 |peta-aposU-chamU2-chamU3
@@ -509,7 +513,7 @@
 
 |
 |P
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-P.png[]
+|image:ka_fontimages/main-capital-P.png[]
 |ison-aposD
 |
 |ison-aposD
@@ -520,7 +524,7 @@
 
 |
 |Q
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-Q.png[]
+|image:ka_fontimages/main-capital-Q.png[]
 |peta-aposU
 |
 |peta-aposU
@@ -531,7 +535,7 @@
 
 |
 |R
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-R.png[]
+|image:ka_fontimages/main-capital-R.png[]
 |peta-chamU
 |
 |peta-chamU
@@ -542,7 +546,7 @@
 
 |
 |T
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-T.png[]
+|image:ka_fontimages/main-capital-T.png[]
 |peta-aposU-chamU2
 |
 |peta-aposU-chamU2
@@ -553,7 +557,7 @@
 
 |
 |U
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-U.png[]
+|image:ka_fontimages/main-capital-U.png[]
 |peta-apelU-chamU2
 |
 |peta-apelU-chamU2
@@ -564,7 +568,7 @@
 
 |
 |V
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-V.png[]
+|image:ka_fontimages/main-capital-V.png[]
 |olig-syneUL-ken2UR
 |
 |olig-syneUL-ken2UR
@@ -575,7 +579,7 @@
 
 |
 |W
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-W.png[]
+|image:ka_fontimages/main-capital-W.png[]
 |peta-elafU
 |
 |peta-elafU
@@ -586,7 +590,7 @@
 
 |
 |X
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-X.png[]
+|image:ka_fontimages/main-capital-X.png[]
 |olig-aposUL-ken2UR
 |
 |olig-aposUL-ken2UR
@@ -597,7 +601,7 @@
 
 |
 |Y
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-Y.png[]
+|image:ka_fontimages/main-capital-Y.png[]
 |peta-elafU-chamU2
 |
 |peta-elafU-chamU2
@@ -608,7 +612,7 @@
 
 |
 |Z
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-Z.png[]
+|image:ka_fontimages/main-capital-Z.png[]
 |olig-ken2U
 |
 |olig-ken2U
@@ -619,7 +623,7 @@
 
 |
 |b
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-b.png[]
+|image:ka_fontimages/main-b.png[]
 |olig-chamUL-ken2UR
 |
 |olig-chamUL-ken2UR
@@ -630,7 +634,7 @@
 
 |
 |c
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-c.png[]
+|image:ka_fontimages/main-c.png[]
 |olig-elafUL-ken2UR
 |
 |olig-elafUL-ken2UR
@@ -641,7 +645,7 @@
 
 |
 |e
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-e.png[]
+|image:ka_fontimages/main-e.png[]
 |peta-kentU
 |
 |peta-kentU
@@ -652,7 +656,7 @@
 
 |
 |i
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-i.png[]
+|image:ka_fontimages/main-i.png[]
 |peta-hypsUL-hypsUR
 |
 |peta-hypsUL-hypsUR
@@ -663,7 +667,7 @@
 
 |
 |o
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-o.png[]
+|image:ka_fontimages/main-o.png[]
 |peta-kentU-hypsUR-hypsU2
 |
 |peta-kentU-hypsUR-hypsU2
@@ -674,7 +678,7 @@
 
 |
 |p
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-p.png[]
+|image:ka_fontimages/main-p.png[]
 |peta-isonU
 |
 |peta-isonU
@@ -685,7 +689,7 @@
 
 |
 |q
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-q.png[]
+|image:ka_fontimages/main-q.png[]
 |peta
 |
 |peta
@@ -696,7 +700,7 @@
 
 |
 |r
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-r.png[]
+|image:ka_fontimages/main-r.png[]
 |peta-hypsUR
 |
 |peta-hypsUR
@@ -707,7 +711,7 @@
 
 |
 |t
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-t.png[]
+|image:ka_fontimages/main-t.png[]
 |peta-hypsUL
 |
 |peta-hypsUL
@@ -718,7 +722,7 @@
 
 |
 |u
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-u.png[]
+|image:ka_fontimages/main-u.png[]
 |peta-kentU-hypsU2
 |
 |peta-kentU-hypsU2
@@ -729,7 +733,7 @@
 
 |
 |v
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-v.png[]
+|image:ka_fontimages/main-v.png[]
 |olig-hypoUL-ken2UR
 |
 |olig-hypoUL-ken2UR
@@ -740,7 +744,7 @@
 
 |
 |w
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-w.png[]
+|image:ka_fontimages/main-w.png[]
 |peta-oligU
 |
 |peta-oligU
@@ -751,7 +755,7 @@
 
 |
 |x
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-x.png[]
+|image:ka_fontimages/main-x.png[]
 |olig-isonUL-ken2UR
 |
 |olig-isonUL-ken2UR
@@ -762,7 +766,7 @@
 
 |
 |y
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-y.png[]
+|image:ka_fontimages/main-y.png[]
 |peta-kentU-hypsUR
 |
 |peta-kentU-hypsUR
@@ -773,7 +777,7 @@
 
 |
 |z
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-z.png[]
+|image:ka_fontimages/main-z.png[]
 |olig-ken2DR
 |
 |olig-ken2DR
@@ -784,7 +788,7 @@
 
 |
 |Ω
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-capital-omega.png[]
+|image:ka_fontimages/main-capital-omega.png[]
 |olig-ken2D
 |liga_olig-ken2D-psefD2
 |olig-ken2D
@@ -795,7 +799,7 @@
 
 |
 |™
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-trademark.png[]
+|image:ka_fontimages/main-trademark.png[]
 |olig-kentDR
 |
 |olig-kentDR
@@ -806,7 +810,7 @@
 
 |
 |0
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-0.png[]
+|image:ka_fontimages/main-0.png[]
 |ison
 |
 |ison
@@ -817,7 +821,7 @@
 
 |
 |1
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-1.png[]
+|image:ka_fontimages/main-1.png[]
 |olig
 |
 |olig
@@ -828,7 +832,7 @@
 
 |
 |2
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-2.png[]
+|image:ka_fontimages/main-2.png[]
 |olig-kentD
 |liga_olig-kentD-psefD2
 |olig-kentD
@@ -839,7 +843,7 @@
 
 |
 |3
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-3.png[]
+|image:ka_fontimages/main-3.png[]
 |olig-kentU
 |
 |olig-kentU
@@ -850,7 +854,7 @@
 
 |
 |4
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-4.png[]
+|image:ka_fontimages/main-4.png[]
 |olig-hypsUR
 |
 |olig-hypsUR
@@ -861,7 +865,7 @@
 
 |
 |5
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-5.png[]
+|image:ka_fontimages/main-5.png[]
 |olig-hypsUL
 |
 |olig-hypsUL
@@ -872,7 +876,7 @@
 
 |
 |6
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-6.png[]
+|image:ka_fontimages/main-6.png[]
 |olig-kentU-hypsUR
 |
 |olig-kentU-hypsUR
@@ -883,7 +887,7 @@
 
 |
 |7
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-7.png[]
+|image:ka_fontimages/main-7.png[]
 |olig-kentU-hypsU2
 |
 |olig-kentU-hypsU2
@@ -894,7 +898,7 @@
 
 |
 |8
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-8.png[]
+|image:ka_fontimages/main-8.png[]
 |olig-hypsUL-hypsUR
 |
 |olig-hypsUL-hypsUR
@@ -905,7 +909,7 @@
 
 |
 |9
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-9.png[]
+|image:ka_fontimages/main-9.png[]
 |olig-kentU-hypsUR-hypsU2
 |
 |olig-kentU-hypsUR-hypsU2
@@ -916,7 +920,7 @@
 
 |
 |!
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-exclamation-point.png[]
+|image:ka_fontimages/main-exclamation-point.png[]
 |apos
 |
 |apos
@@ -927,7 +931,7 @@
 
 |
 |@
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-at-sign.png[]
+|image:ka_fontimages/main-at-sign.png[]
 |elaf
 |
 |elaf
@@ -938,7 +942,7 @@
 
 |
 |#
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-number-sign.png[]
+|image:ka_fontimages/main-number-sign.png[]
 |apel
 |
 |apel
@@ -949,7 +953,7 @@
 
 |
 |$
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-dollarsign.png[]
+|image:ka_fontimages/main-dollarsign.png[]
 |cham
 |
 |cham
@@ -960,7 +964,7 @@
 
 |
 |%
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-percent-sign.png[]
+|image:ka_fontimages/main-percent-sign.png[]
 |apos-chamU
 |
 |apos-chamU
@@ -971,7 +975,7 @@
 
 |
 |^
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-up-caret.png[]
+|image:ka_fontimages/main-up-caret.png[]
 |elaf-chamU
 |
 |elaf-chamU
@@ -982,7 +986,7 @@
 
 |
 |&
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-ampersand.png[]
+|image:ka_fontimages/main-ampersand.png[]
 |apel-chamU
 |
 |apel-chamU
@@ -993,7 +997,7 @@
 
 |
 |*
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-asterisk.png[]
+|image:ka_fontimages/main-asterisk.png[]
 |cham-chamU
 |
 |cham-chamU
@@ -1004,7 +1008,7 @@
 
 |
 |(
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-left-paren.png[]
+|image:ka_fontimages/main-left-paren.png[]
 |apos-chamU-chamU2
 |
 |apos-chamU-chamU2
@@ -1015,7 +1019,7 @@
 
 |
 |-
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-hyphen.png[]
+|image:ka_fontimages/main-hyphen.png[]
 |hypo
 |
 |hypo
@@ -1026,7 +1030,7 @@
 
 |
 |_
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-underscore.png[]
+|image:ka_fontimages/main-underscore.png[]
 |syne
 |
 |syne
@@ -1037,7 +1041,7 @@
 
 |
 |`
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-grave.png[]
+|image:ka_fontimages/main-grave.png[]
 |ken2
 |
 |ken2
@@ -1048,7 +1052,7 @@
 
 |
 |+
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-plus.png[]
+|image:ka_fontimages/main-plus.png[]
 |stav
 |cros
 |stav
@@ -1059,7 +1063,7 @@
 
 |
 |=
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-equal-sign.png[]
+|image:ka_fontimages/main-equal-sign.png[]
 |brea
 |
 |brea
@@ -1070,7 +1074,7 @@
 
 |
 |<
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-left-caret.png[]
+|image:ka_fontimages/main-left-caret.png[]
 |res2
 |
 |bare-diplR
@@ -1081,7 +1085,7 @@
 
 |
 |,
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-comma.png[]
+|image:ka_fontimages/main-comma.png[]
 |res1
 |
 |bare-haplR
@@ -1092,7 +1096,7 @@
 
 |
 |>
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-right-caret.png[]
+|image:ka_fontimages/main-right-caret.png[]
 |res4
 |
 |bare-tetrR
@@ -1103,7 +1107,7 @@
 
 |
 |.
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-period.png[]
+|image:ka_fontimages/main-period.png[]
 |res3
 |
 |bare-tripR
@@ -1114,7 +1118,7 @@
 
 |
 |/
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-slash.png[]
+|image:ka_fontimages/main-slash.png[]
 |bare
 |
 |bare
@@ -1125,7 +1129,7 @@
 
 |
 |?
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-question-mark.png[]
+|image:ka_fontimages/main-question-mark.png[]
 |resh
 |
 |bare-hapl-gorgU
@@ -1136,7 +1140,7 @@
 
 |
 |\
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/main-backslash.png[]
+|image:ka_fontimages/main-backslash.png[]
 |barl
 |
 |barl
@@ -1158,7 +1162,7 @@
 
 |Martyria
 |!
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-exclamation-point.png[]
+|image:ka_fontimages/martyria-exclamation-point.png[]
 |mpaU
 |
 |mpaU
@@ -1169,7 +1173,7 @@
 
 |
 |#
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-number-sign.png[]
+|image:ka_fontimages/martyria-number-sign.png[]
 |mgaU
 |
 |mgaU
@@ -1180,7 +1184,7 @@
 
 |
 |$
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-dollarsign.png[]
+|image:ka_fontimages/martyria-dollarsign.png[]
 |mdiU
 |
 |mdiU
@@ -1191,7 +1195,7 @@
 
 |
 |%
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-percent-sign.png[]
+|image:ka_fontimages/martyria-percent-sign.png[]
 |mkeU
 |
 |mkeU
@@ -1202,7 +1206,7 @@
 
 |
 |&
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-ampersand.png[]
+|image:ka_fontimages/martyria-ampersand.png[]
 |mneU
 |
 |mneU
@@ -1213,7 +1217,7 @@
 
 |
 |,
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-comma.png[]
+|image:ka_fontimages/martyria-comma.png[]
 |chitrig
 |
 |chi-trigU
@@ -1224,7 +1228,7 @@
 
 |
 |/
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-slash.png[]
+|image:ka_fontimages/martyria-slash.png[]
 |plag
 |
 |plag
@@ -1235,7 +1239,7 @@
 
 |
 |1
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-1.png[]
+|image:ka_fontimages/martyria-1.png[]
 |mpa
 |
 |mpa
@@ -1246,7 +1250,7 @@
 
 |
 |2
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-2.png[]
+|image:ka_fontimages/martyria-2.png[]
 |mbou
 |
 |mbou
@@ -1257,7 +1261,7 @@
 
 |
 |3
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-3.png[]
+|image:ka_fontimages/martyria-3.png[]
 |mga
 |
 |mga
@@ -1268,7 +1272,7 @@
 
 |
 |4
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-4.png[]
+|image:ka_fontimages/martyria-4.png[]
 |mdi
 |
 |mdi
@@ -1279,7 +1283,7 @@
 
 |
 |5
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-5.png[]
+|image:ka_fontimages/martyria-5.png[]
 |mke
 |
 |mke
@@ -1290,7 +1294,7 @@
 
 |
 |6
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-6.png[]
+|image:ka_fontimages/martyria-6.png[]
 |mzo
 |
 |mzo
@@ -1301,7 +1305,7 @@
 
 |
 |7
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-7.png[]
+|image:ka_fontimages/martyria-7.png[]
 |mne
 |
 |mne
@@ -1312,7 +1316,7 @@
 
 |
 |<
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-left-caret.png[]
+|image:ka_fontimages/martyria-left-caret.png[]
 |chitrigU
 |
 |chiU-trigU2
@@ -1323,7 +1327,7 @@
 
 |
 |@
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-at-sign.png[]
+|image:ka_fontimages/martyria-at-sign.png[]
 |mbouU
 |
 |mbouU
@@ -1334,7 +1338,7 @@
 
 |
 |A
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-A.png[]
+|image:ka_fontimages/martyria-capital-A.png[]
 |mbetaU
 |
 |mbetaU
@@ -1345,7 +1349,7 @@
 
 |
 |B
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-B.png[]
+|image:ka_fontimages/martyria-capital-B.png[]
 |chigargU
 |
 |chiU-gargU2
@@ -1356,7 +1360,7 @@
 
 |
 |C
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-C.png[]
+|image:ka_fontimages/martyria-capital-C.png[]
 |chihemiU
 |
 |chiU-hemiU2
@@ -1367,7 +1371,7 @@
 
 |
 |D
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-D.png[]
+|image:ka_fontimages/martyria-capital-D.png[]
 |mbetaapoU
 |
 |mbetaU-apoiU2
@@ -1378,7 +1382,7 @@
 
 |
 |E
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-E.png[]
+|image:ka_fontimages/martyria-capital-E.png[]
 |mnanaU
 |
 |mnanaU
@@ -1389,7 +1393,7 @@
 
 |
 |F
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-F.png[]
+|image:ka_fontimages/martyria-capital-F.png[]
 |mscnenaU
 |
 |mscnenaU
@@ -1400,7 +1404,7 @@
 
 |
 |G
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-G.png[]
+|image:ka_fontimages/martyria-capital-G.png[]
 |mzygosU
 |
 |mzygosU
@@ -1411,7 +1415,7 @@
 
 |
 |H
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-H.png[]
+|image:ka_fontimages/martyria-capital-H.png[]
 |mklitonU
 |
 |mklitonU
@@ -1422,7 +1426,7 @@
 
 |
 |I
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-I.png[]
+|image:ka_fontimages/martyria-capital-I.png[]
 |plfirstmode
 |
 |malfa-apoiU
@@ -1433,7 +1437,7 @@
 
 |
 |J
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-J.png[]
+|image:ka_fontimages/martyria-capital-J.png[]
 |mspathiU
 |
 |mspathiU
@@ -1444,7 +1448,7 @@
 
 |
 |M
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-M.png[]
+|image:ka_fontimages/martyria-capital-M.png[]
 |chidigoU
 |
 |chiU-digoU2
@@ -1455,7 +1459,7 @@
 
 |
 |N
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-N.png[]
+|image:ka_fontimages/martyria-capital-N.png[]
 |chigorgU
 |
 |chiU-gorgU2
@@ -1466,7 +1470,7 @@
 
 |
 |O
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-O.png[]
+|image:ka_fontimages/martyria-capital-O.png[]
 |plsecondmode
 |
 |mbeta-apoiU
@@ -1477,7 +1481,7 @@
 
 |
 |P
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-P.png[]
+|image:ka_fontimages/martyria-capital-P.png[]
 |gravemode
 |
 |grav
@@ -1488,7 +1492,7 @@
 
 |
 |Q
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-Q.png[]
+|image:ka_fontimages/martyria-capital-Q.png[]
 |malfaU
 |
 |malfaU
@@ -1499,7 +1503,7 @@
 
 |
 |R
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-R.png[]
+|image:ka_fontimages/martyria-capital-R.png[]
 |mdeltaapoU
 |
 |mdeltU-apoiU2
@@ -1510,7 +1514,7 @@
 
 |
 |S
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-S.png[]
+|image:ka_fontimages/martyria-capital-S.png[]
 |mnenaU
 |
 |mnenaU
@@ -1521,7 +1525,7 @@
 
 |
 |T
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-T.png[]
+|image:ka_fontimages/martyria-capital-T.png[]
 |malfaapoU
 |
 |malfaU-apoiU2
@@ -1532,7 +1536,7 @@
 
 |
 |U
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-U.png[]
+|image:ka_fontimages/martyria-capital-U.png[]
 |mdeltU
 |
 |mdeltU
@@ -1543,7 +1547,7 @@
 
 |
 |V
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-V.png[]
+|image:ka_fontimages/martyria-capital-V.png[]
 |chiargU
 |
 |chiU-argoU2
@@ -1554,7 +1558,7 @@
 
 |
 |W
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-W.png[]
+|image:ka_fontimages/martyria-capital-W.png[]
 |mlamdaU
 |
 |mlamdaU
@@ -1565,7 +1569,7 @@
 
 |
 |X
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-X.png[]
+|image:ka_fontimages/martyria-capital-X.png[]
 |chidiarU
 |
 |chiU-diarU2
@@ -1576,7 +1580,7 @@
 
 |
 |Y
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-Y.png[]
+|image:ka_fontimages/martyria-capital-Y.png[]
 |mhypoU
 |
 |mhypoU
@@ -1587,7 +1591,7 @@
 
 |
 |Z
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-capital-Z.png[]
+|image:ka_fontimages/martyria-capital-Z.png[]
 |chitriaU
 |
 |chiU-triaU2
@@ -1598,7 +1602,7 @@
 
 |
 |[
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-left-bracket.png[]
+|image:ka_fontimages/martyria-left-bracket.png[]
 |fourthmode
 |
 |mdelt-apoiU-hypsU2
@@ -1609,7 +1613,7 @@
 
 |
 |^
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-up-caret.png[]
+|image:ka_fontimages/martyria-up-caret.png[]
 |mzoU
 |
 |mzoU
@@ -1620,7 +1624,7 @@
 
 |
 |`
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-grave.png[]
+|image:ka_fontimages/martyria-grave.png[]
 |mprim
 |
 |mprim
@@ -1631,7 +1635,7 @@
 
 |
 |a
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-a.png[]
+|image:ka_fontimages/martyria-a.png[]
 |mbeta
 |
 |mbeta
@@ -1642,7 +1646,7 @@
 
 |
 |b
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-b.png[]
+|image:ka_fontimages/martyria-b.png[]
 |chigarg
 |
 |chi-gargU
@@ -1653,7 +1657,7 @@
 
 |
 |c
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-c.png[]
+|image:ka_fontimages/martyria-c.png[]
 |chihemi
 |
 |chi-hemiU
@@ -1664,7 +1668,7 @@
 
 |
 |d
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-d.png[]
+|image:ka_fontimages/martyria-d.png[]
 |mbetaapo
 |
 |mbeta-apoiU
@@ -1675,7 +1679,7 @@
 
 |
 |e
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-e.png[]
+|image:ka_fontimages/martyria-e.png[]
 |mnana
 |
 |mnana
@@ -1686,7 +1690,7 @@
 
 |
 |f
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-f.png[]
+|image:ka_fontimages/martyria-f.png[]
 |mscnena
 |
 |mscnena
@@ -1697,7 +1701,7 @@
 
 |
 |g
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-g.png[]
+|image:ka_fontimages/martyria-g.png[]
 |mzygos
 |
 |mzygos
@@ -1708,7 +1712,7 @@
 
 |
 |h
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-h.png[]
+|image:ka_fontimages/martyria-h.png[]
 |mkliton
 |
 |mkliton
@@ -1719,7 +1723,7 @@
 
 |
 |i
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-i.png[]
+|image:ka_fontimages/martyria-i.png[]
 |firstmode
 |
 |malpha
@@ -1730,7 +1734,7 @@
 
 |
 |j
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-j.png[]
+|image:ka_fontimages/martyria-j.png[]
 |mspathi
 |
 |mspathi
@@ -1741,7 +1745,7 @@
 
 |
 |m
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-m.png[]
+|image:ka_fontimages/martyria-m.png[]
 |chidigo
 |
 |chi-digoU
@@ -1752,7 +1756,7 @@
 
 |
 |n
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-n.png[]
+|image:ka_fontimages/martyria-n.png[]
 |chigorg
 |
 |chi-gorgU
@@ -1763,7 +1767,7 @@
 
 |
 |o
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-o.png[]
+|image:ka_fontimages/martyria-o.png[]
 |secondmode
 |
 |mbetaapo-mfon
@@ -1774,7 +1778,7 @@
 
 |
 |p
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-p.png[]
+|image:ka_fontimages/martyria-p.png[]
 |nana
 |
 |mnana-isa2U
@@ -1785,7 +1789,7 @@
 
 |
 |q
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-q.png[]
+|image:ka_fontimages/martyria-q.png[]
 |malfa
 |
 |malfa
@@ -1796,7 +1800,7 @@
 
 |
 |r
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-r.png[]
+|image:ka_fontimages/martyria-r.png[]
 |mdeltaapo
 |
 |mdelt-apoiU
@@ -1807,7 +1811,7 @@
 
 |
 |s
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-s.png[]
+|image:ka_fontimages/martyria-s.png[]
 |mnena
 |
 |mnena
@@ -1818,7 +1822,7 @@
 
 |
 |t
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-t.png[]
+|image:ka_fontimages/martyria-t.png[]
 |malfaapo
 |
 |malfa-apoiU
@@ -1829,7 +1833,7 @@
 
 |
 |u
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-u.png[]
+|image:ka_fontimages/martyria-u.png[]
 |mdelt
 |
 |mdelt
@@ -1840,7 +1844,7 @@
 
 |
 |v
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-v.png[]
+|image:ka_fontimages/martyria-v.png[]
 |chiargo
 |
 |chi-argoU
@@ -1851,7 +1855,7 @@
 
 |
 |w
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-w.png[]
+|image:ka_fontimages/martyria-w.png[]
 |mlamda
 |
 |mlamda
@@ -1862,7 +1866,7 @@
 
 |
 |x
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-x.png[]
+|image:ka_fontimages/martyria-x.png[]
 |chidiar
 |
 |chi-diarU
@@ -1873,7 +1877,7 @@
 
 |
 |y
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-y.png[]
+|image:ka_fontimages/martyria-y.png[]
 |mhypo
 |
 |mhypo
@@ -1884,7 +1888,7 @@
 
 |
 |z
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-z.png[]
+|image:ka_fontimages/martyria-z.png[]
 |chitria
 |
 |chi-triaU
@@ -1895,7 +1899,7 @@
 
 |
 |{
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-left-curly-bracket.png[]
+|image:ka_fontimages/martyria-left-curly-bracket.png[]
 |plfourthmode
 |
 |deta-apoiU
@@ -1906,7 +1910,7 @@
 
 |
 |~
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-tilde.png[]
+|image:ka_fontimages/martyria-tilde.png[]
 |mprimU
 |
 |mprimU
@@ -1917,7 +1921,7 @@
 
 |
 |π
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-pi.png[]
+|image:ka_fontimages/martyria-pi.png[]
 |thirdmode
 |
 |nana-apoiU
@@ -1928,7 +1932,7 @@
 
 |
 |“
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/martyria-left-double-quote.png[]
+|image:ka_fontimages/martyria-left-double-quote.png[]
 |lege
 |
 |lege
@@ -1950,7 +1954,7 @@
 
 |Fthora
 |!
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-exclamation-point.png[]
+|image:ka_fontimages/fthora-exclamation-point.png[]
 |indpaUR
 |
 |indpaUR
@@ -1961,7 +1965,7 @@
 
 |
 |@
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-at-sign.png[]
+|image:ka_fontimages/fthora-at-sign.png[]
 |indbouUR
 |
 |indbouUR
@@ -1972,7 +1976,7 @@
 
 |
 |"
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-double-quote.png[]
+|image:ka_fontimages/fthora-double-quote.png[]
 |sharp2DR
 |spec_apos-sharp2D
 |sharp2DR
@@ -1983,7 +1987,7 @@
 
 |
 |#
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-number-sign.png[]
+|image:ka_fontimages/fthora-number-sign.png[]
 |indgaUR
 |
 |indgaUR
@@ -1994,7 +1998,7 @@
 
 |
 |$
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-dollarsign.png[]
+|image:ka_fontimages/fthora-dollarsign.png[]
 |inddiUR
 |
 |inddiUR
@@ -2005,7 +2009,7 @@
 
 |
 |%
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-percent-sign.png[]
+|image:ka_fontimages/fthora-percent-sign.png[]
 |indkeUR
 |
 |indkeUR
@@ -2016,7 +2020,7 @@
 
 |
 |^
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-up-caret.png[]
+|image:ka_fontimages/fthora-up-caret.png[]
 |indzoUR
 |
 |indzoUR
@@ -2027,7 +2031,7 @@
 
 |
 |&
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-ampersand.png[]
+|image:ka_fontimages/fthora-ampersand.png[]
 |indneUR
 |
 |indneUR
@@ -2038,7 +2042,7 @@
 
 |
 |'
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-single-quote.png[]
+|image:ka_fontimages/fthora-single-quote.png[]
 |sharp2D
 |
 |sharp2D
@@ -2049,7 +2053,7 @@
 
 |
 |+
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-plus.png[]
+|image:ka_fontimages/fthora-plus.png[]
 |sharpDR
 |spec_apos-sharpD
 |sharpDR
@@ -2060,7 +2064,7 @@
 
 |
 |,
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-comma.png[]
+|image:ka_fontimages/fthora-comma.png[]
 |permflatU
 |
 |permflatU
@@ -2071,7 +2075,7 @@
 
 |
 |-
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-hyphen.png[]
+|image:ka_fontimages/fthora-hyphen.png[]
 |flatU
 |
 |flatU
@@ -2082,7 +2086,7 @@
 
 |
 |.
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-period.png[]
+|image:ka_fontimages/fthora-period.png[]
 |permsharpU
 |
 |permsharpU
@@ -2093,7 +2097,7 @@
 
 |
 |1
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-1.png[]
+|image:ka_fontimages/fthora-1.png[]
 |indpaUL
 |
 |indpaUL
@@ -2104,7 +2108,7 @@
 
 |
 |2
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-2.png[]
+|image:ka_fontimages/fthora-2.png[]
 |indbouUL
 |
 |indbouUL
@@ -2115,7 +2119,7 @@
 
 |
 |3
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-3.png[]
+|image:ka_fontimages/fthora-3.png[]
 |indgaUL
 |
 |indgaUL
@@ -2126,7 +2130,7 @@
 
 |
 |4
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-4.png[]
+|image:ka_fontimages/fthora-4.png[]
 |inddiUL
 |
 |inddiUL
@@ -2137,7 +2141,7 @@
 
 |
 |5
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-5.png[]
+|image:ka_fontimages/fthora-5.png[]
 |indkeUL
 |
 |indkeUL
@@ -2148,7 +2152,7 @@
 
 |
 |6
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-6.png[]
+|image:ka_fontimages/fthora-6.png[]
 |indzoUL
 |
 |indzoUL
@@ -2159,7 +2163,7 @@
 
 |
 |7
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-7.png[]
+|image:ka_fontimages/fthora-7.png[]
 |indneUL
 |
 |indneUL
@@ -2170,7 +2174,7 @@
 
 |
 |:
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-colon.png[]
+|image:ka_fontimages/fthora-colon.png[]
 |flat2U2R2
 |
 |flat2U2R2
@@ -2181,7 +2185,7 @@
 
 |
 |;
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-semicolon.png[]
+|image:ka_fontimages/fthora-semicolon.png[]
 |flat2U
 |
 |flat2U
@@ -2192,7 +2196,7 @@
 
 |
 |<
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-left-caret.png[]
+|image:ka_fontimages/fthora-left-caret.png[]
 |permflatD
 |spec_apos-permflatD
 |permflatD
@@ -2203,7 +2207,7 @@
 
 |
 |=
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-equal-sign.png[]
+|image:ka_fontimages/fthora-equal-sign.png[]
 |sharpD
 |
 |sharpD
@@ -2214,7 +2218,7 @@
 
 |
 |>
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-right-caret.png[]
+|image:ka_fontimages/fthora-right-caret.png[]
 |permsharpD
 |spec_apos-permsharpD
 |permsharpD
@@ -2225,7 +2229,7 @@
 
 |
 |A
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-A.png[]
+|image:ka_fontimages/fthora-capital-A.png[]
 |fhcpaDR
 |spec_apos-fhcpaD
 |fhcpaDR
@@ -2236,7 +2240,7 @@
 
 |
 |D
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-D.png[]
+|image:ka_fontimages/fthora-capital-D.png[]
 |fscdiDR
 |spec_apos-fscdiD
 |fscdiDR
@@ -2247,7 +2251,7 @@
 
 |
 |E
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-E.png[]
+|image:ka_fontimages/fthora-capital-E.png[]
 |fdgaDR
 |spec_apos-fdgaD
 |fdgaDR
@@ -2258,7 +2262,7 @@
 
 |
 |F
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-F.png[]
+|image:ka_fontimages/fthora-capital-F.png[]
 |fscnenaDR
 |spec_apos-fscnenaD
 |fscnenaDR
@@ -2269,7 +2273,7 @@
 
 |
 |G
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-G.png[]
+|image:ka_fontimages/fthora-capital-G.png[]
 |fzygosDR
 |spec_apos-fzygosD
 |fzygosDR
@@ -2280,7 +2284,7 @@
 
 |
 |H
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-H.png[]
+|image:ka_fontimages/fthora-capital-H.png[]
 |fklitonDR
 |spec_apos-fklitonD
 |fklitonDR
@@ -2291,7 +2295,7 @@
 
 |
 |I
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-I.png[]
+|image:ka_fontimages/fthora-capital-I.png[]
 |fdneDR
 |spec_apos-fdneD
 |fdneDR
@@ -2302,7 +2306,7 @@
 
 |
 |J
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-J.png[]
+|image:ka_fontimages/fthora-capital-J.png[]
 |fspathiDR
 |spec_apos-fspathiD
 |fspathiDR
@@ -2313,7 +2317,7 @@
 
 |
 |K
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-K.png[]
+|image:ka_fontimages/fthora-capital-K.png[]
 |fajemDR
 |spec_apos-fajemD
 |fajemDR
@@ -2324,7 +2328,7 @@
 
 |
 |Q
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-Q.png[]
+|image:ka_fontimages/fthora-capital-Q.png[]
 |fdpaDR
 |spec_apos-fdpaD
 |fdpaDR
@@ -2335,7 +2339,7 @@
 
 |
 |R
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-R.png[]
+|image:ka_fontimages/fthora-capital-R.png[]
 |fddiDR
 |spec_apos-fddiD
 |fddiDR
@@ -2346,7 +2350,7 @@
 
 |
 |S
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-S.png[]
+|image:ka_fontimages/fthora-capital-S.png[]
 |fnenaDR
 |spec_apos-fnenaD
 |fnenaDR
@@ -2357,7 +2361,7 @@
 
 |
 |T
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-T.png[]
+|image:ka_fontimages/fthora-capital-T.png[]
 |fdkeDR
 |spec_apos-fdkeD
 |fdkeDR
@@ -2368,7 +2372,7 @@
 
 |
 |U
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-U.png[]
+|image:ka_fontimages/fthora-capital-U.png[]
 |fdhineDR
 |spec_apos-fdhineD
 |fdhineDR
@@ -2379,7 +2383,7 @@
 
 |
 |W
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-W.png[]
+|image:ka_fontimages/fthora-capital-W.png[]
 |fdbouDR
 |spec_apos-fdbouD
 |fdbouDR
@@ -2390,7 +2394,7 @@
 
 |
 |Y
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-Y.png[]
+|image:ka_fontimages/fthora-capital-Y.png[]
 |fdhizoDR
 |spec_apos-fdhizoD
 |fdhizoDR
@@ -2401,7 +2405,7 @@
 
 |
 |[
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-left-bracket.png[]
+|image:ka_fontimages/fthora-left-bracket.png[]
 |flat1U
 |
 |flat1U
@@ -2412,7 +2416,7 @@
 
 |
 |]
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-right-bracket.png[]
+|image:ka_fontimages/fthora-right-bracket.png[]
 |sharp1D
 |
 |sharp1D
@@ -2423,7 +2427,7 @@
 
 |
 |_
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-underscore.png[]
+|image:ka_fontimages/fthora-underscore.png[]
 |flatU2R2
 |
 |flatU2R2
@@ -2434,7 +2438,7 @@
 
 |
 |a
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-a.png[]
+|image:ka_fontimages/fthora-a.png[]
 |fhcpaU
 |
 |fhcpaU
@@ -2445,7 +2449,7 @@
 
 |
 |d
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-d.png[]
+|image:ka_fontimages/fthora-d.png[]
 |fscdiU
 |
 |fscdiU
@@ -2456,7 +2460,7 @@
 
 |
 |e
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-e.png[]
+|image:ka_fontimages/fthora-e.png[]
 |fdgaU
 |
 |fdgaU
@@ -2467,7 +2471,7 @@
 
 |
 |f
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-f.png[]
+|image:ka_fontimages/fthora-f.png[]
 |fscnenaU
 |
 |fscnenaU
@@ -2478,7 +2482,7 @@
 
 |
 |g
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-g.png[]
+|image:ka_fontimages/fthora-g.png[]
 |fzygosU
 |
 |fzygosU
@@ -2489,7 +2493,7 @@
 
 |
 |h
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-h.png[]
+|image:ka_fontimages/fthora-h.png[]
 |fklitοnU
 |
 |fklitοnU
@@ -2500,7 +2504,7 @@
 
 |
 |i
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-i.png[]
+|image:ka_fontimages/fthora-i.png[]
 |fdhineU
 |
 |fdhineU
@@ -2511,7 +2515,7 @@
 
 |
 |j
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-j.png[]
+|image:ka_fontimages/fthora-j.png[]
 |fspathiU
 |
 |fspathiU
@@ -2522,7 +2526,7 @@
 
 |
 |k
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-k.png[]
+|image:ka_fontimages/fthora-k.png[]
 |fajemU
 |
 |fajemU
@@ -2533,7 +2537,7 @@
 
 |
 |q
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-q.png[]
+|image:ka_fontimages/fthora-q.png[]
 |fdpaU
 |
 |fdpaU
@@ -2544,7 +2548,7 @@
 
 |
 |r
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-r.png[]
+|image:ka_fontimages/fthora-r.png[]
 |fddiU
 |
 |fddiU
@@ -2555,7 +2559,7 @@
 
 |
 |s
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-s.png[]
+|image:ka_fontimages/fthora-s.png[]
 |fnenaU
 |
 |fnenaU
@@ -2566,7 +2570,7 @@
 
 |
 |t
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-t.png[]
+|image:ka_fontimages/fthora-t.png[]
 |fdkeU
 |
 |fdkeU
@@ -2577,7 +2581,7 @@
 
 |
 |u
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-u.png[]
+|image:ka_fontimages/fthora-u.png[]
 |fdhineU
 |
 |fdhineU
@@ -2588,7 +2592,7 @@
 
 |
 |w
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-w.png[]
+|image:ka_fontimages/fthora-w.png[]
 |fdbouU
 |
 |fdbouU
@@ -2599,7 +2603,7 @@
 
 |
 |y
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-y.png[]
+|image:ka_fontimages/fthora-y.png[]
 |fdhizoU
 |
 |fdhizoU
@@ -2610,7 +2614,7 @@
 
 |
 |{
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-left-curly-bracket.png[]
+|image:ka_fontimages/fthora-left-curly-bracket.png[]
 |flat1U2R2
 |
 |flat1U2R2
@@ -2621,7 +2625,7 @@
 
 |
 |}
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-right-curly-bracket.png[]
+|image:ka_fontimages/fthora-right-curly-bracket.png[]
 |sharp1DR
 |spec_apos-sharp1D
 |sharp1DR
@@ -2632,7 +2636,7 @@
 
 |
 |¥
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-yen.png[]
+|image:ka_fontimages/fthora-yen.png[]
 |fdhizoUR
 |
 |fdhizoUR
@@ -2643,7 +2647,7 @@
 
 |
 |¨
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-diaeresis.png[]
+|image:ka_fontimages/fthora-diaeresis.png[]
 |fdhineUR
 |
 |fdhineUR
@@ -2654,7 +2658,7 @@
 
 |
 |©
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-copyright.png[]
+|image:ka_fontimages/fthora-copyright.png[]
 |fzygUR
 |
 |fzygUR
@@ -2665,7 +2669,7 @@
 
 |
 |®
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-restricted.png[]
+|image:ka_fontimages/fthora-restricted.png[]
 |fddiUR
 |
 |fddiUR
@@ -2676,7 +2680,7 @@
 
 |
 |´
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-acute.png[]
+|image:ka_fontimages/fthora-acute.png[]
 |fnanaUR
 |
 |fnanaUR
@@ -2687,7 +2691,7 @@
 
 |
 |ß
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-eszett.png[]
+|image:ka_fontimages/fthora-eszett.png[]
 |fnenaUR
 |
 |fnenaUR
@@ -2698,7 +2702,7 @@
 
 |
 |å
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-a-ring.png[]
+|image:ka_fontimages/fthora-a-ring.png[]
 |fhcpaUR
 |
 |fhcpaUR
@@ -2709,7 +2713,7 @@
 
 |
 |œ
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-oe.png[]
+|image:ka_fontimages/fthora-oe.png[]
 |fdpaUR
 |
 |fdpaUR
@@ -2720,7 +2724,7 @@
 
 |
 |ƒ
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-florin.png[]
+|image:ka_fontimages/fthora-florin.png[]
 |fscnenaUR
 |
 |fscnenaUR
@@ -2731,7 +2735,7 @@
 
 |
 |ˆ
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-circumflex.png[]
+|image:ka_fontimages/fthora-circumflex.png[]
 |fdneUR
 |
 |fdneUR
@@ -2742,7 +2746,7 @@
 
 |
 |˚
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-alternate-degree-sign.png[]
+|image:ka_fontimages/fthora-alternate-degree-sign.png[]
 |fajemUR
 |
 |fajemUR
@@ -2753,7 +2757,7 @@
 
 |
 |–
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-dash.png[]
+|image:ka_fontimages/fthora-dash.png[]
 |flatU2R2
 |
 |flatU2R2
@@ -2764,7 +2768,7 @@
 
 |
 |†
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-dagger.png[]
+|image:ka_fontimages/fthora-dagger.png[]
 |fdkeUR
 |
 |fdkeUR
@@ -2775,7 +2779,7 @@
 
 |
 |∂
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-derivative.png[]
+|image:ka_fontimages/fthora-derivative.png[]
 |fscdiUR
 |
 |fscdiUR
@@ -2786,7 +2790,7 @@
 
 |
 |∆
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-delta.png[]
+|image:ka_fontimages/fthora-capital-delta.png[]
 |fspathiUR
 |
 |fspathiUR
@@ -2797,7 +2801,7 @@
 
 |
 |∑
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-capital-sigma.png[]
+|image:ka_fontimages/fthora-capital-sigma.png[]
 |fdbouUR
 |
 |fdbouUR
@@ -2808,7 +2812,7 @@
 
 |
 |≠
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/fthora-unequal-sign.png[]
+|image:ka_fontimages/fthora-unequal-sign.png[]
 |sharpD2
 |spec_apos2-sharpD
 |sharpD2
@@ -2830,7 +2834,7 @@
 
 |Combo
 |-
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-hyphen.png[]
+|image:ka_fontimages/combo-hyphen.png[]
 |peta-hypoU
 |
 |peta-hypoU
@@ -2841,7 +2845,7 @@
 
 |
 |0
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-0.png[]
+|image:ka_fontimages/combo-0.png[]
 |olig-ken2U-hypsUR-hypsU2
 |
 |olig-ken2U-hypsUR-hypsU2
@@ -2852,7 +2856,7 @@
 
 |
 |1
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-1.png[]
+|image:ka_fontimages/combo-1.png[]
 |olig-hypsUL-kentU-hypsU2
 |
 |olig-hypsUL-kentU-hypsU2
@@ -2863,7 +2867,7 @@
 
 |
 |2
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-2.png[]
+|image:ka_fontimages/combo-2.png[]
 |olig-hypsUL-hypsU-hypsUR
 |
 |olig-hypsUL-hypsU-hypsUR
@@ -2874,7 +2878,7 @@
 
 |
 |3
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-3.png[]
+|image:ka_fontimages/combo-3.png[]
 |olig-hypsUL-ken2U-hypsUR-hypsU2
 |
 |olig-hypsUL-ken2U-hypsUR-hypsU2
@@ -2885,7 +2889,7 @@
 
 |
 |4
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-4.png[]
+|image:ka_fontimages/combo-4.png[]
 |olig-hypsUL-kentU-hypsUR-hypsU2
 |
 |olig-hypsUL-kentU-hypsUR-hypsU2
@@ -2896,7 +2900,7 @@
 
 |
 |C
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-capital-C.png[]
+|image:ka_fontimages/combo-capital-C.png[]
 |olig-apelU
 |
 |olig-apelU
@@ -2907,7 +2911,7 @@
 
 |
 |V
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-capital-V.png[]
+|image:ka_fontimages/combo-capital-V.png[]
 |olig-chamU
 |
 |olig-chamU
@@ -2918,7 +2922,7 @@
 
 |
 |X
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-capital-X.png[]
+|image:ka_fontimages/combo-capital-X.png[]
 |olig-aposU
 |
 |olig-aposU
@@ -2929,7 +2933,7 @@
 
 |
 |[
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-left-bracket.png[]
+|image:ka_fontimages/combo-left-bracket.png[]
 |diplD-heteD
 |
 |diplD-heteD
@@ -2940,7 +2944,7 @@
 
 |
 |]
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-right-bracket.png[]
+|image:ka_fontimages/combo-right-bracket.png[]
 |tetrD-heteD
 |
 |tetrD-heteD
@@ -2951,7 +2955,7 @@
 
 |
 |_
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-underscore.png[]
+|image:ka_fontimages/combo-underscore.png[]
 |peta-syneU
 |
 |peta-syneU
@@ -2962,7 +2966,7 @@
 
 |
 |c
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-c.png[]
+|image:ka_fontimages/combo-c.png[]
 |olig-petaU
 |
 |olig-petaU
@@ -2973,7 +2977,7 @@
 
 |
 |i
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-i.png[]
+|image:ka_fontimages/combo-i.png[]
 |olig-hypsUL-ken2U
 |
 |olig-hypsUL-ken2U
@@ -2984,7 +2988,7 @@
 
 |
 |s
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-s.png[]
+|image:ka_fontimages/combo-s.png[]
 |klasU2L
 |spec_olig-aposU-klasU2L
 |if after olig-aposU
@@ -2995,7 +2999,7 @@
 
 |
 |u
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-u.png[]
+|image:ka_fontimages/combo-u.png[]
 |olig-ken2U-hypsUR
 |
 |olig-ken2U-hypsUR
@@ -3006,7 +3010,7 @@
 
 |
 |v
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-v.png[]
+|image:ka_fontimages/combo-v.png[]
 |olig-hypoU
 |
 |olig-hypoU
@@ -3017,7 +3021,7 @@
 
 |
 |x
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-x.png[]
+|image:ka_fontimages/combo-x.png[]
 |olig-isonU
 |
 |olig-isonU
@@ -3028,7 +3032,7 @@
 
 |
 |{
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-left-curly-bracket.png[]
+|image:ka_fontimages/combo-left-curly-bracket.png[]
 |tripD0.9R
 |
 |tripD-heteD2
@@ -3039,7 +3043,7 @@
 
 |
 |}
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/combo-right-curly-bracket.png[]
+|image:ka_fontimages/combo-right-curly-bracket.png[]
 |spsefD2
 |
 |psefD2
@@ -3061,7 +3065,7 @@
 
 |Chronos
 |,
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-comma.png[]
+|image:ka_fontimages/chronos-comma.png[]
 |argoU
 |
 |argoU
@@ -3072,7 +3076,7 @@
 
 |
 |.
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-period.png[]
+|image:ka_fontimages/chronos-period.png[]
 |hemiU
 |
 |hemiU
@@ -3083,7 +3087,7 @@
 
 |
 |/
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-slash.png[]
+|image:ka_fontimages/chronos-slash.png[]
 |diargU
 |
 |diargU
@@ -3094,7 +3098,7 @@
 
 |
 |A
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-A.png[]
+|image:ka_fontimages/chronos-capital-A.png[]
 |dotdigoU
 |
 |dotdigoU
@@ -3105,7 +3109,7 @@
 
 |
 |B
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-B.png[]
+|image:ka_fontimages/chronos-capital-B.png[]
 |dotgorgU2L
 |
 |dotgorgU2L
@@ -3116,7 +3120,7 @@
 
 |
 |C
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-C.png[]
+|image:ka_fontimages/chronos-capital-C.png[]
 |dotgorgD
 |
 |dotgorgD
@@ -3127,7 +3131,7 @@
 
 |
 |D
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-D.png[]
+|image:ka_fontimages/chronos-capital-D.png[]
 |dotdigoD
 |
 |dotdigoD
@@ -3138,7 +3142,7 @@
 
 |
 |E
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-E.png[]
+|image:ka_fontimages/chronos-capital-E.png[]
 |dottrigD
 |
 |dottrigD
@@ -3149,7 +3153,7 @@
 
 |
 |F
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-F.png[]
+|image:ka_fontimages/chronos-capital-F.png[]
 |dotdigoUR
 |
 |dotdigoUR
@@ -3182,7 +3186,7 @@
 
 |
 |M
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-M.png[]
+|image:ka_fontimages/chronos-capital-M.png[]
 |dotgorgU2R
 |
 |dotgorgU2R
@@ -3193,7 +3197,7 @@
 
 |
 |N
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-N.png[]
+|image:ka_fontimages/chronos-capital-N.png[]
 |dotgorgDR
 |
 |dotgorgDR
@@ -3204,7 +3208,7 @@
 
 |
 |Q
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-Q.png[]
+|image:ka_fontimages/chronos-capital-Q.png[]
 |dottrigU
 |
 |dottrigU
@@ -3215,7 +3219,7 @@
 
 |
 |R
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-R.png[]
+|image:ka_fontimages/chronos-capital-R.png[]
 |dottrigUR
 |
 |dottrigUR
@@ -3226,7 +3230,7 @@
 
 |
 |S
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-S.png[]
+|image:ka_fontimages/chronos-capital-S.png[]
 |dotdigoU2
 |
 |dotdigoU2
@@ -3237,7 +3241,7 @@
 
 |
 |T
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-T.png[]
+|image:ka_fontimages/chronos-capital-T.png[]
 |dottrigU2L
 |
 |dottrigU2L
@@ -3248,7 +3252,7 @@
 
 |
 |U
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-V.png[]
+|image:ka_fontimages/chronos-capital-V.png[]
 |dottrigU2R
 |
 |dottrigU2R
@@ -3259,7 +3263,7 @@
 
 |
 |V
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-V.png[]
+|image:ka_fontimages/chronos-capital-V.png[]
 |dotgorgUR
 |
 |dotgorgUR
@@ -3270,7 +3274,7 @@
 
 |
 |W
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-W.png[]
+|image:ka_fontimages/chronos-capital-W.png[]
 |dottrigU2
 |
 |dottrigU2
@@ -3281,7 +3285,7 @@
 
 |
 |X
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-X.png[]
+|image:ka_fontimages/chronos-capital-X.png[]
 |dotgorgU2
 |
 |dotgorgU2
@@ -3292,7 +3296,7 @@
 
 |
 |Y
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-Y.png[]
+|image:ka_fontimages/chronos-capital-Y.png[]
 |dottrigDR
 |
 |dottrigDR
@@ -3303,7 +3307,7 @@
 
 |
 |Z
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-Z.png[]
+|image:ka_fontimages/chronos-capital-Z.png[]
 |dotgorgU
 |
 |dotgorgU
@@ -3314,7 +3318,7 @@
 
 |
 |\
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-backslash.png[]
+|image:ka_fontimages/chronos-backslash.png[]
 |koroU
 |
 |koroU
@@ -3325,7 +3329,7 @@
 
 |
 |?
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-backslash.png[]
+|image:ka_fontimages/chronos-backslash.png[]
 |koroUR
 |
 |koroUR
@@ -3336,7 +3340,7 @@
 
 |
 |a
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-a.png[]
+|image:ka_fontimages/chronos-a.png[]
 |digoU
 |
 |digoU
@@ -3347,7 +3351,7 @@
 
 |
 |b
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-b.png[]
+|image:ka_fontimages/chronos-b.png[]
 |gorgU2L
 |
 |gorgU2L
@@ -3358,7 +3362,7 @@
 
 |
 |c
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-c.png[]
+|image:ka_fontimages/chronos-c.png[]
 |gorgD
 |
 |gorgD
@@ -3369,7 +3373,7 @@
 
 |
 |d
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-d.png[]
+|image:ka_fontimages/chronos-d.png[]
 |digoD
 |
 |digoD
@@ -3380,7 +3384,7 @@
 
 |
 |e
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-e.png[]
+|image:ka_fontimages/chronos-e.png[]
 |trigD
 |
 |trigD
@@ -3391,7 +3395,7 @@
 
 |
 |f
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-f.png[]
+|image:ka_fontimages/chronos-f.png[]
 |digoUR
 |
 |digoUR
@@ -3402,7 +3406,7 @@
 
 |
 |g
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-g.png[]
+|image:ka_fontimages/chronos-g.png[]
 |digoU2L
 |
 |digoU2L
@@ -3413,7 +3417,7 @@
 
 |
 |h
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-h.png[]
+|image:ka_fontimages/chronos-h.png[]
 |digoDR
 |
 |digoDR
@@ -3424,7 +3428,7 @@
 
 |
 |j
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-j.png[]
+|image:ka_fontimages/chronos-j.png[]
 |digoU2R
 |
 |digoU2R
@@ -3435,7 +3439,7 @@
 
 |
 |m
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-m.png[]
+|image:ka_fontimages/chronos-m.png[]
 |gorgU2R
 |
 |gorgU2R
@@ -3446,7 +3450,7 @@
 
 |
 |n
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-n.png[]
+|image:ka_fontimages/chronos-n.png[]
 |gorgDR
 |
 |gorgDR
@@ -3457,7 +3461,7 @@
 
 |
 |q
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-q.png[]
+|image:ka_fontimages/chronos-q.png[]
 |trigU
 |
 |trigU
@@ -3468,7 +3472,7 @@
 
 |
 |r
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-r.png[]
+|image:ka_fontimages/chronos-r.png[]
 |trigUR
 |
 |trigUR
@@ -3479,7 +3483,7 @@
 
 |
 |s
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-s.png[]
+|image:ka_fontimages/chronos-s.png[]
 |digoU2
 |
 |digoU2
@@ -3490,7 +3494,7 @@
 
 |
 |t
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-t.png[]
+|image:ka_fontimages/chronos-t.png[]
 |trigU2L
 |
 |trigU2L
@@ -3501,7 +3505,7 @@
 
 |
 |u
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-u.png[]
+|image:ka_fontimages/chronos-u.png[]
 |trigU2R
 |
 |trigU2R
@@ -3512,7 +3516,7 @@
 
 |
 |v
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-v.png[]
+|image:ka_fontimages/chronos-v.png[]
 |gorgUR
 |
 |gorgUR
@@ -3523,7 +3527,7 @@
 
 |
 |w
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-w.png[]
+|image:ka_fontimages/chronos-w.png[]
 |trigU2
 |
 |trig
@@ -3534,7 +3538,7 @@
 
 |
 |x
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-x.png[]
+|image:ka_fontimages/chronos-x.png[]
 |gorgU2
 |
 |gorgU2
@@ -3545,7 +3549,7 @@
 
 |
 |y
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-y.png[]
+|image:ka_fontimages/chronos-y.png[]
 |trigDR
 |
 |trigDR
@@ -3556,7 +3560,7 @@
 
 |
 |z
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-z.png[]
+|image:ka_fontimages/chronos-z.png[]
 |gorgU
 |
 |gorgU
@@ -3567,7 +3571,7 @@
 
 |
 |\|
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-pipe.png[]
+|image:ka_fontimages/chronos-pipe.png[]
 |hyfeU
 |
 |
@@ -3578,7 +3582,7 @@
 
 |
 |å
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-a-ring.png[]
+|image:ka_fontimages/chronos-a-ring.png[]
 |digodotU
 |
 |digodotU
@@ -3589,7 +3593,7 @@
 
 |
 |∫
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-integral.png[]
+|image:ka_fontimages/chronos-integral.png[]
 |gorgdotU2L
 |
 |gorgdotU2L
@@ -3600,7 +3604,7 @@
 
 |
 |ç
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-c-cedilla.png[]
+|image:ka_fontimages/chronos-c-cedilla.png[]
 |gorgdotD
 |
 |gorgdotD
@@ -3611,7 +3615,7 @@
 
 |
 |∂
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-derivative.png[]
+|image:ka_fontimages/chronos-derivative.png[]
 |digodotD
 |
 |digodotD
@@ -3622,7 +3626,7 @@
 
 |
 |´
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-acute.png[]
+|image:ka_fontimages/chronos-acute.png[]
 |trigdotD
 |
 |trigdotD
@@ -3633,7 +3637,7 @@
 
 |
 |ƒ
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-florin.png[]
+|image:ka_fontimages/chronos-florin.png[]
 |digodotR
 |
 |digodotR
@@ -3644,7 +3648,7 @@
 
 |
 |©
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-copyright.png[]
+|image:ka_fontimages/chronos-copyright.png[]
 |digodotU2L
 |
 |digodotU2L
@@ -3655,7 +3659,7 @@
 
 |
 |˙
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-dot.png[]
+|image:ka_fontimages/chronos-dot.png[]
 |digodotDR
 |
 |digodotDR
@@ -3666,7 +3670,7 @@
 
 |
 |∆
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-dot.png[]
+|image:ka_fontimages/chronos-dot.png[]
 |digodotU2R
 |
 |digodotU2R
@@ -3677,7 +3681,7 @@
 
 |
 |μ
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-mu.png[]
+|image:ka_fontimages/chronos-mu.png[]
 |gorgdotU2R
 |
 |gorgdotU2R
@@ -3688,7 +3692,7 @@
 
 |
 |˜
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-small-tilde.png[]
+|image:ka_fontimages/chronos-small-tilde.png[]
 |gorgdotDR
 |
 |gorgdotDR
@@ -3699,7 +3703,7 @@
 
 |
 |œ
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-oe.png[]
+|image:ka_fontimages/chronos-oe.png[]
 |trigdotU
 |
 |trigdotU
@@ -3710,7 +3714,7 @@
 
 |
 |®
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-restricted.png[]
+|image:ka_fontimages/chronos-restricted.png[]
 |trigdotUR
 |
 |trigdotUR
@@ -3721,7 +3725,7 @@
 
 |
 |ß
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-eszett.png[]
+|image:ka_fontimages/chronos-eszett.png[]
 |digodotU2
 |
 |digodotU2
@@ -3732,7 +3736,7 @@
 
 |
 |†
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-dagger.png[]
+|image:ka_fontimages/chronos-dagger.png[]
 |trigdotU2L
 |
 |trigdotU2L
@@ -3743,7 +3747,7 @@
 
 |
 |¨
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-diaeresis.png[]
+|image:ka_fontimages/chronos-diaeresis.png[]
 |trigdotU2R
 |
 |trigdotU2R
@@ -3754,7 +3758,7 @@
 
 |
 |√
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-sqrt.png[]
+|image:ka_fontimages/chronos-sqrt.png[]
 |gorgdotUR
 |
 |gorgdotUR
@@ -3765,7 +3769,7 @@
 
 |
 |∑
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-sigma.png[]
+|image:ka_fontimages/chronos-capital-sigma.png[]
 |trigdotU2
 |
 |trigdotU2
@@ -3776,7 +3780,7 @@
 
 |
 |≈
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-almost-equal.png[]
+|image:ka_fontimages/chronos-almost-equal.png[]
 |gorgdotU2
 |
 |gorgdotU2
@@ -3787,7 +3791,7 @@
 
 |
 |¥
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-yen.png[]
+|image:ka_fontimages/chronos-yen.png[]
 |trigdotDR
 |
 |trigdotDR
@@ -3798,7 +3802,7 @@
 
 |
 |Ω
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/chronos-capital-omega.png[]
+|image:ka_fontimages/chronos-capital-omega.png[]
 |gorgdotU
 |
 |gorgdotU
@@ -3820,7 +3824,7 @@
 
 |Archaia
 |!
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-exclamation-point.png[]
+|image:ka_fontimages/archaia-exclamation-point.png[]
 |oxei-aposU
 |
 |oxei-aposU
@@ -3831,7 +3835,7 @@
 
 |
 |#
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-number-sign.png[]
+|image:ka_fontimages/archaia-number-sign.png[]
 |oxei-apelU
 |
 |oxei-apelU
@@ -3842,7 +3846,7 @@
 
 |
 |$
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-dollarsign.png[]
+|image:ka_fontimages/archaia-dollarsign.png[]
 |oxei-chamU
 |
 |oxei-chamU
@@ -3853,7 +3857,7 @@
 
 |
 |.
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-period.png[]
+|image:ka_fontimages/archaia-period.png[]
 |syna
 |
 |syna
@@ -3864,7 +3868,7 @@
 
 |
 |0
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-0.png[]
+|image:ka_fontimages/archaia-0.png[]
 |oxei-isonU
 |
 |oxei-isonU
@@ -3875,7 +3879,7 @@
 
 |
 |1
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-1.png[]
+|image:ka_fontimages/archaia-1.png[]
 |oxei
 |
 |oxei
@@ -3886,7 +3890,7 @@
 
 |
 |2
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-2.png[]
+|image:ka_fontimages/archaia-2.png[]
 |oxei-kentD
 |
 |oxei-kentD
@@ -3897,7 +3901,7 @@
 
 |
 |3
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-3.png[]
+|image:ka_fontimages/archaia-3.png[]
 |oxei-kentU
 |
 |oxei-kentU
@@ -3908,7 +3912,7 @@
 
 |
 |4
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-4.png[]
+|image:ka_fontimages/archaia-4.png[]
 |oxei-hypsUR
 |
 |oxei-hypsUR
@@ -3919,7 +3923,7 @@
 
 |
 |5
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-5.png[]
+|image:ka_fontimages/archaia-5.png[]
 |oxei-hypsUL
 |
 |oxei-hypsUL
@@ -3930,7 +3934,7 @@
 
 |
 |6
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-6.png[]
+|image:ka_fontimages/archaia-6.png[]
 |oxei-kentU-hypsUR
 |
 |oxei-kentU-hypsUR
@@ -3941,7 +3945,7 @@
 
 |
 |7
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-7.png[]
+|image:ka_fontimages/archaia-7.png[]
 |oxei-kentU-hypsU2
 |
 |oxei-kentU-hypsU2
@@ -3952,7 +3956,7 @@
 
 |
 |8
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-8.png[]
+|image:ka_fontimages/archaia-8.png[]
 |oxei-hypsUL-hypsUR
 |
 |oxei-hypsUL-hypsUR
@@ -3963,7 +3967,7 @@
 
 |
 |9
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-9.png[]
+|image:ka_fontimages/archaia-9.png[]
 |oxei-kentU-hypsUR-hypsU2
 |
 |oxei-kentU-hypsUR-hypsU2
@@ -3974,7 +3978,7 @@
 
 |
 |@
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-at-sign.png[]
+|image:ka_fontimages/archaia-at-sign.png[]
 |oxei-elafU
 |
 |oxei-elafU
@@ -3985,7 +3989,7 @@
 
 |
 |A
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-capital-A.png[]
+|image:ka_fontimages/archaia-capital-A.png[]
 |oldklasD
 |
 |oldklasD
@@ -3996,7 +4000,7 @@
 
 |
 |B
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-capital-B.png[]
+|image:ka_fontimages/archaia-capital-B.png[]
 |
 |
 |
@@ -4007,7 +4011,7 @@
 
 |
 |C
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-capital-C.png[]
+|image:ka_fontimages/archaia-capital-C.png[]
 |oxei-apelUL-ken2UR
 |
 |oxei-apelUL-ken2UR
@@ -4018,7 +4022,7 @@
 
 |
 |L
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-capital-L.png[]
+|image:ka_fontimages/archaia-capital-L.png[]
 |lygiD
 |
 |lygiD
@@ -4029,7 +4033,7 @@
 
 |
 |M
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-capital-M.png[]
+|image:ka_fontimages/archaia-capital-M.png[]
 |
 |
 |
@@ -4040,7 +4044,7 @@
 
 |
 |N
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-capital-N.png[]
+|image:ka_fontimages/archaia-capital-N.png[]
 |opsefD2
 |
 |opsefD2
@@ -4051,7 +4055,7 @@
 
 |
 |P
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-capital-P.png[]
+|image:ka_fontimages/archaia-capital-P.png[]
 |isakU
 |
 |isakU
@@ -4062,7 +4066,7 @@
 
 |
 |S
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-capital-S.png[]
+|image:ka_fontimages/archaia-capital-S.png[]
 |oldklasDR
 |
 |oldklasDR
@@ -4073,7 +4077,7 @@
 
 |
 |V
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-capital-V.png[]
+|image:ka_fontimages/archaia-capital-V.png[]
 |oxei-syneUL-ken2UR
 |
 |oxei-syneUL-ken2UR
@@ -4084,7 +4088,7 @@
 
 |
 |X
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-capital-X.png[]
+|image:ka_fontimages/archaia-capital-X.png[]
 |oxei-aposUL-ken2UR
 |
 |oxei-aposUL-ken2UR
@@ -4095,7 +4099,7 @@
 
 |
 |Z
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-capital-Z.png[]
+|image:ka_fontimages/archaia-capital-Z.png[]
 |oxei-ken2U
 |
 |oxei-ken2U
@@ -4106,7 +4110,7 @@
 
 |
 |[
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-left-bracket.png[]
+|image:ka_fontimages/archaia-left-bracket.png[]
 |tromD
 |
 |tromDR
@@ -4117,7 +4121,7 @@
 
 |
 |]
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-right-bracket.png[]
+|image:ka_fontimages/archaia-right-bracket.png[]
 |ekstD
 |
 |ekstD
@@ -4128,7 +4132,7 @@
 
 |
 |a
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-a.png[]
+|image:ka_fontimages/archaia-a.png[]
 |oldklasU
 |
 |oldklasU
@@ -4139,7 +4143,7 @@
 
 |
 |b
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-b.png[]
+|image:ka_fontimages/archaia-b.png[]
 |oxei-chamUL-ken2UR
 |
 |oxei-chamUL-ken2UR
@@ -4150,7 +4154,7 @@
 
 |
 |c
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-c.png[]
+|image:ka_fontimages/archaia-c.png[]
 |oxei-elafUL-ken2UR
 |
 |oxei-elafUL-ken2UR
@@ -4161,7 +4165,7 @@
 
 |
 |d
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-d.png[]
+|image:ka_fontimages/archaia-d.png[]
 |oldklasUR0.1
 |
 |oldklasUR0.1
@@ -4172,7 +4176,7 @@
 
 |
 |l
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-l.png[]
+|image:ka_fontimages/archaia-l.png[]
 |lygiDL
 |
 |lygiDL
@@ -4183,7 +4187,7 @@
 
 |
 |m
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-m.png[]
+|image:ka_fontimages/archaia-m.png[]
 |opsklas
 |
 |klasD-psefD2
@@ -4194,7 +4198,7 @@
 
 |
 |n
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-n.png[]
+|image:ka_fontimages/archaia-n.png[]
 |opsef
 |
 |opsefD
@@ -4205,7 +4209,7 @@
 
 |
 |p
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-p.png[]
+|image:ka_fontimages/archaia-p.png[]
 |isakUL1.1
 |
 |isakUL1.1
@@ -4216,7 +4220,7 @@
 
 |
 |s
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-s.png[]
+|image:ka_fontimages/archaia-s.png[]
 |oldklasUR
 |
 |oldklasUR
@@ -4227,7 +4231,7 @@
 
 |
 |v
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-v.png[]
+|image:ka_fontimages/archaia-v.png[]
 |oxei-hypoUL-ken2UR
 |
 |oxei-hypoUL-ken2UR
@@ -4238,7 +4242,7 @@
 
 |
 |x
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-x.png[]
+|image:ka_fontimages/archaia-x.png[]
 |oxei-isonUL-ken2UR
 |
 |oxei-isonUL-ken2UR
@@ -4249,7 +4253,7 @@
 
 |
 |z
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-z.png[]
+|image:ka_fontimages/archaia-z.png[]
 |oxei-ken2DR
 |
 |oxei-ken2DR
@@ -4260,7 +4264,7 @@
 
 |
 |{
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-left-curly-bracket.png[]
+|image:ka_fontimages/archaia-left-curly-bracket.png[]
 |tromDR
 |
 |tromDR
@@ -4271,7 +4275,7 @@
 
 |
 |\|
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-pipe.png[]
+|image:ka_fontimages/archaia-pipe.png[]
 |pias
 |
 |pias
@@ -4282,7 +4286,7 @@
 
 |
 |~
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-tilde.png[]
+|image:ka_fontimages/archaia-tilde.png[]
 |kentU0.1
 |
 |kentU0.1
@@ -4293,7 +4297,7 @@
 
 |
 |Ω
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-capital-omega.png[]
+|image:ka_fontimages/archaia-capital-omega.png[]
 |oxei-ken2D-psefD2
 |
 |oxei-ken2D-psefD2
@@ -4304,7 +4308,7 @@
 
 |
 |™
-|image:https://github.com/t-bullock/kassia/blob/abstractify/org/ka_fontimages/archaia-trademark.png[]
+|image:ka_fontimages/archaia-trademark.png[]
 |oxei-kentDR-psefD2
 |
 |oxei-kentDR-psefD2
