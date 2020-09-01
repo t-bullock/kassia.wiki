@@ -1,4 +1,3 @@
-# Adding New Neume Fonts
 Kassia will search the [fonts](/t-bullock/kassia/tree/master/fonts) folder for neume fonts. Only the TTF format is supported, due to a limitation by an underlying library (ReportLab). If a font is broken up into multiple files, place them all in a folder with the font family name. See [New Stathis](/t-bullock/kassia/tree/master/fonts/KA%20New%20Stathis) as an example. 
 
 ## Font Configuration Files
