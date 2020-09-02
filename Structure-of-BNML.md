@@ -14,7 +14,7 @@ Replaces "troparion". Used for any text that will include neumes and may want to
 A syllable of music, which includes a group of neumes and one syllable of lyrics.
 
 ### Neume Group
-A chunk of neumes which includes one base (primary) neume, and secondary neumes.
+A chunk of neumes which includes one base (primary) neume, secondary neumes, and possibly linking neumes, accidentals, etc.
 
 ### Neume
 A single musical pitch or melodic gesture.
@@ -103,15 +103,15 @@ Individual lyric syllable (could be hyphen or underscore).
             <syllable>
                 <neume-group> <!-- type = ordinary, martyria, or chronagogic -->
                     <neume>vare</neume> <!-- type = base/primary, linking, chronos, or martyria -->
-    				<neume>olig</neume>
-    				<neume type="linking">homaDR</neume>
-    			</neume-group>
+                    <neume>olig</neume>
+                    <neume type="linking">homaDR</neume>
+                </neume-group>
                 <lyric>Lord</lyric>
             </syllable>
             <syllable>
                 <neume-group>
                     <neume>ison</neume>
-                    </neume-group>
+                </neume-group>
                 <lyric>_</lyric>
             </syllable>
             <syllable>
@@ -135,18 +135,22 @@ Individual lyric syllable (could be hyphen or underscore).
                 <lyric>cried</lyric>
             </syllable>
             <syllable>
-                <neume-group>apos</neume-group>
-                <lyric>_</lyric>
-            </syllable>
-            <syllable>
-                <neume-group>apos</neume-group>
+                <neume-group>
+                    <neume>apos</neume>
+                </neume-group>
                 <lyric>_</lyric>
             </syllable>
             <syllable>
                 <neume-group>
-                	<neume>apos</neume>
-                	<neume type="linking">antiD</neume>
-                	<neumes>haplD</neumes>
+                    <neume>apos</neume>
+                </neume-group>
+                <lyric>_</lyric>
+            </syllable>
+            <syllable>
+                <neume-group>
+                    <neume>apos</neume>
+                    <neume type="linking">antiD</neume>
+                    <neumes>haplD</neumes>
             	</neume-group>
                 <lyric>un-</lyric>
             </syllable>
