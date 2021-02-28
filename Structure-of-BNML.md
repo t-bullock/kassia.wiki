@@ -17,10 +17,33 @@ A syllable of music, which includes a group of neumes and one syllable of lyrics
 A chunk of neumes which includes one base (primary) neume, secondary neumes, and possibly linking neumes, accidentals, etc.
 
 ### Neume
-A single musical pitch or melodic gesture.
+A single musical pitch or melodic gesture. Can take "type" attribute to designate type of neume. Types arguments are "primary", "secondary", "linking", "chronos", "martyria". If no types are specified, the first neume in a group that is not a bareia is assumed to be "primary", and all others are assumed to be "secondary".
 
 ### Lyric
-Individual lyric syllable (could be hyphen or underscore).
+Individual lyric syllable (could be hyphen). Can take "con" attribute to designate a connector between lyrics.
+Ex:
+```xml
+<syllable>
+    <lyric con="u">Lord</lyric>
+    <neume-group>
+        <neume>bare</neume>
+        <neume type="primary">olig</neume>
+        <neume type="linking">homaDR</neume>
+    </neume-group>
+</syllable>
+<syllable>
+    <lyric con="u" />
+    <neume-group>
+        <neume>ison</neume>
+    </neume-group>
+</syllable>
+<syllable>
+    <lyric>I</lyric>
+    <neume-group>
+        <neume>apos</neume>
+    </neume-group>
+</syllable>
+```
 
 ## Example
 
