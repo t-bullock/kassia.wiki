@@ -1,5 +1,5 @@
 ifdef::env-github[]
-:imagesdir: https://github.com/t-bullock/kassia/blob/master/docs/org
+:imagesdir: https://github.com/t-bullock/kassia/blob/main/docs/org
 endif::[]
 
 [cols=9*,options=header]
