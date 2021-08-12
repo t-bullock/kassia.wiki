@@ -1,4 +1,4 @@
-Kassia will search the [fonts](/t-bullock/kassia/tree/master/fonts) folder for neume fonts. Only the TTF format is supported, due to a limitation by an underlying library (ReportLab). If a font is broken up into multiple files, place them all in a folder with the font family name. See [New Stathis](/t-bullock/kassia/tree/master/fonts/KA%20New%20Stathis) as an example. 
+Kassia will search the [fonts](/t-bullock/kassia/tree/main/fonts) folder for neume fonts. Only the TTF format is supported, due to a limitation by an underlying library (ReportLab). If a font is broken up into multiple files, place them all in a folder with the font family name. See [New Stathis](/t-bullock/kassia/tree/main/fonts/KA%20New%20Stathis) as an example. 
 
 ## Font Configuration Files
 Each neume font also needs to be accompanied by two font configuration files: ```glyphnames.yaml``` and ```classes.yaml```. These configuration files must be placed in the same folder as the neume font.
